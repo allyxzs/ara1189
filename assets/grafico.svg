@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="sans-serif">
+<rect width="760" height="360" fill="#021a19"/>
+<text x="36" y="42" fill="#ecfeff" font-size="24" font-weight="700">ARA 1189 — Loneliness Plan</text>
+<text x="36" y="68" fill="#99d8d2" font-size="14">planned minutes per day (demo, 2026-12-17)</text>
+<rect x="70" y="275.0" width="58" height="25.0" rx="14" fill="#2dd4bf"/>
+<circle cx="99" cy="257.0" r="9" fill="none" stroke="#ecfeff" stroke-width="3"/>
+<text x="99" y="326" fill="#99d8d2" font-size="13" text-anchor="middle">Day 1 · 5m</text>
+<rect x="162" y="265.0" width="58" height="35.0" rx="14" fill="#2dd4bf"/>
+<circle cx="191" cy="247.0" r="9" fill="none" stroke="#ecfeff" stroke-width="3"/>
+<text x="191" y="326" fill="#99d8d2" font-size="13" text-anchor="middle">Day 2 · 7m</text>
+<rect x="254" y="230.0" width="58" height="70.0" rx="14" fill="#2dd4bf"/>
+<circle cx="283" cy="212.0" r="9" fill="none" stroke="#ecfeff" stroke-width="3"/>
+<text x="283" y="326" fill="#99d8d2" font-size="13" text-anchor="middle">Day 3 · 14m</text>
+<rect x="346" y="150.0" width="58" height="150.0" rx="14" fill="#2dd4bf"/>
+<circle cx="375" cy="132.0" r="9" fill="none" stroke="#ecfeff" stroke-width="3"/>
+<text x="375" y="326" fill="#99d8d2" font-size="13" text-anchor="middle">Day 4 · 30m</text>
+<rect x="438" y="150.0" width="58" height="150.0" rx="14" fill="#2dd4bf"/>
+<circle cx="467" cy="132.0" r="9" fill="none" stroke="#ecfeff" stroke-width="3"/>
+<text x="467" y="326" fill="#99d8d2" font-size="13" text-anchor="middle">Day 5 · 30m</text>
+<rect x="530" y="175.0" width="58" height="125.0" rx="14" fill="#2dd4bf"/>
+<circle cx="559" cy="157.0" r="9" fill="none" stroke="#ecfeff" stroke-width="3"/>
+<text x="559" y="326" fill="#99d8d2" font-size="13" text-anchor="middle">Day 6 · 25m</text>
+<rect x="622" y="150.0" width="58" height="150.0" rx="14" fill="#2dd4bf"/>
+<circle cx="651" cy="132.0" r="9" fill="none" stroke="#ecfeff" stroke-width="3"/>
+<text x="651" y="326" fill="#99d8d2" font-size="13" text-anchor="middle">Day 7 · 30m</text>
+</svg>
