@@ -1,0 +1,22 @@
+{
+  "minutes_per_day": 30,
+  "comfort": 2,
+  "interests": [
+    "music",
+    "books",
+    "walking"
+  ],
+  "barriers": [
+    "shyness",
+    "evenings"
+  ],
+  "completed": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+  ]
+}
